@@ -1,0 +1,73 @@
+body {
+    font-family: "domine", serif;
+    align-items: center;
+    text-align: center;
+    background-color: #b8c0ff;
+}
+
+header{
+    font-family:"Birthstone", cursive;
+    font-size: 50px;
+    background-color: #ada7ff;
+}
+
+h3 {
+    font-family: "Imperial Script";
+    font-size: 50px;
+}
+
+.foto-personagem {
+    padding: 15px;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    margin-top: 0;
+    border-style: double;
+}
+
+h2 {
+    font-size: 50px;
+    font-family: "Birthstone", cursive;
+}
+
+.personagem-container {
+    display: flex;
+    justify-content: center;
+    /* centraliza no meio */
+    gap: 30px;
+    /* espaço entre os personagens */
+    flex-wrap: wrap;
+    /* quebra para baixo no celular */
+}
+
+
+.titulo-fanfic {
+    text-align: center;
+    /* centraliza o texto */
+    background-color: #b298dc;
+    font-family: "Birthstone", cursive;
+}
+
+.personagem-container2 {
+    display: flex;
+    justify-content: center;
+    /* centraliza no meio */
+    gap: 30px;
+    /* espaço entre os personagens */
+    flex-wrap: wrap;
+    /* quebra para baixo no celular */
+}
+
+.container.principal {
+    display: flex;
+    /* Coloca os <main> lado a lado */
+    flex-wrap: wrap;
+    /* Quebra linha se não couber na tela */
+    gap: 20px;
+    /* Espaço entre os <main> */
+    padding: 20px;
+}
+
+.foto-capa {
+    border-radius: 5%;
+}
